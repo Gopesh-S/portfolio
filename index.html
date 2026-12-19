@@ -1,1204 +1,319 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Portfolio of Gopesh S - Software Engineer, Full Stack Developer, and Machine Learning Enthusiast. B.Tech IT '27 graduate with expertise in Java, Python, SQL, REST APIs, and Web Development." />
-  <meta name="keywords" content="Gopesh S, Gopesh S Portfolio, Software Engineer, Java Developer, Full Stack Developer, Python, Machine Learning, Web Developer, Nandha Engineering College" />
-  <meta name="author" content="Gopesh S" />
-  <meta name="theme-color" content="#0F172A" />
-
-  <!-- Open Graph Meta Tags -->
-  <meta property="og:title" content="Gopesh S | Software Engineer Portfolio" />
-  <meta property="og:description" content="Full Stack & Machine Learning Engineer proficient in Java, Python, SQL, REST APIs, and Data Structures. Discover projects, internships, and achievements." />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://gopeshs.dev" />
-
-  <!-- Twitter Card Meta Tags -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Gopesh S | Software Engineer" />
-  <meta name="twitter:description" content="Explore Gopesh S's software engineering portfolio, project case studies, and coding achievements." />
-
-  <title>Gopesh S | Software Engineer Portfolio</title>
-
-  <!-- Google Fonts: Poppins & Inter -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-
-  <!-- Font Awesome Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-
-  <!-- Favicon -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>" />
-
-  <!-- Stylesheets -->
-  <link rel="stylesheet" href="css/style.css" />
-  <link rel="stylesheet" href="css/animations.css" />
-  <link rel="stylesheet" href="css/responsive.css" />
-
-  <!-- Structured Data JSON-LD for Recruiters & Search Engines -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Gopesh S",
-    "jobTitle": "Software Engineer",
-    "email": "mailto:gopeshmuhil@gmail.com",
-    "telephone": "+919976768999",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Tirupur",
-      "addressRegion": "Tamilnadu",
-      "addressCountry": "India"
-    },
-    "almaMater": "Nandha Engineering College",
-    "knowsAbout": ["Java", "Python", "SQL", "Data Structures & Algorithms", "Full Stack Web Development", "Machine Learning", "REST APIs"],
-    "sameAs": [
-      "https://github.com/Gopesh-S",
-      "https://www.linkedin.com/in/gopesh-s/"
-    ]
-  }
-  </script>
-
-  <!-- EmailJS SDK -->
-
-
-</head>
-<body>
-  <!-- Scroll Progress Bar -->
-  <div id="scroll-progress-bar" class="scroll-progress-bar" aria-hidden="true"></div>
-
-  <!-- Mouse Glow Cursor Container -->
-  <div id="mouse-glow" class="mouse-glow" aria-hidden="true"></div>
-
-  <!-- Background Animated Elements -->
-  <div class="bg-decoration-layer" aria-hidden="true">
-    <div class="glow-blob blob-1"></div>
-    <div class="glow-blob blob-2"></div>
-    <div class="glow-blob blob-3"></div>
-    <div class="particle-grid"></div>
-  </div>
-
-  <!-- Sticky Header / Navigation Bar -->
-  <header id="main-header" class="main-header">
-    <div class="nav-container">
-      <a href="#home" class="nav-logo" id="nav-logo-btn" aria-label="Gopesh S Home">
-        
-        <span class="logo-text">Gopesh<span class="logo-accent"></span></span>
-      </a>
-
-      <nav id="desktop-nav" class="desktop-nav" aria-label="Primary Navigation">
-        <ul class="nav-links">
-          <li><a href="#home" class="nav-link active" id="nav-item-home">Home</a></li>
-          <li><a href="#about" class="nav-link" id="nav-item-about">About</a></li>
-          <li><a href="#skills" class="nav-link" id="nav-item-skills">Skills</a></li>
-          <li><a href="#projects" class="nav-link" id="nav-item-projects">Projects</a></li>
-          <li><a href="#education" class="nav-link" id="nav-item-education">Education</a></li>
-          <li><a href="#experience" class="nav-link" id="nav-item-experience">Experience</a></li>
-          <li><a href="#certifications" class="nav-link" id="nav-item-certifications">Certifications</a></li>
-          <li><a href="#achievements" class="nav-link" id="nav-item-achievements">Achievements</a></li>
-          <li><a href="#profiles" class="nav-link" id="nav-item-profiles">Profiles</a></li>
-          <li><a href="#contact" class="nav-link" id="nav-item-contact">Contact</a></li>
-        </ul>
-      </nav>
-
-      <div class="nav-actions">
-        <!-- Theme Toggle Button -->
-        <button id="theme-toggle-btn" class="theme-toggle-btn" aria-label="Toggle Light and Dark Mode" title="Switch Theme">
-          <i class="fa-solid fa-moon theme-icon-dark" id="theme-icon-dark"></i>
-          <i class="fa-solid fa-sun theme-icon-light" id="theme-icon-light"></i>
-        </button>
-
-        <!-- Quick Action CTA -->
-        <a href="#contact" class="btn btn-outline btn-sm nav-cta" id="nav-contact-cta">
-          <i class="fa-solid fa-paper-plane"></i> Hire Me
-        </a>
-
-        <!-- Hamburger Menu Button -->
-        <button id="hamburger-menu-btn" class="hamburger-menu-btn" aria-label="Toggle Mobile Navigation Menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
-          <span class="hamburger-line"></span>
-          <span class="hamburger-line"></span>
-          <span class="hamburger-line"></span>
-        </button>
-      </div>
-    </div>
-
-    <!-- Mobile Drawer Navigation -->
-    <div id="mobile-nav-drawer" class="mobile-nav-drawer" aria-hidden="true">
-      <div class="mobile-nav-header">
-        <span class="mobile-logo"> Gopesh</span>
-        <button id="close-mobile-nav-btn" class="close-mobile-btn" aria-label="Close Mobile Menu">
-          <i class="fa-solid fa-xmark"></i>
-        </button>
-      </div>
-      <ul class="mobile-nav-links">
-        <li><a href="#home" class="mobile-nav-link" id="mobile-item-home"><i class="fa-solid fa-house"></i> Home</a></li>
-        <li><a href="#about" class="mobile-nav-link" id="mobile-item-about"><i class="fa-solid fa-user"></i> About</a></li>
-        <li><a href="#skills" class="mobile-nav-link" id="mobile-item-skills"><i class="fa-solid fa-code"></i> Skills</a></li>
-        <li><a href="#projects" class="mobile-nav-link" id="mobile-item-projects"><i class="fa-solid fa-laptop-code"></i> Projects</a></li>
-        <li><a href="#education" class="mobile-nav-link" id="mobile-item-education"><i class="fa-solid fa-graduation-cap"></i> Education</a></li>
-        <li><a href="#experience" class="mobile-nav-link" id="mobile-item-experience"><i class="fa-solid fa-briefcase"></i> Experience</a></li>
-        <li><a href="#certifications" class="mobile-nav-link" id="mobile-item-certifications"><i class="fa-solid fa-certificate"></i> Certifications</a></li>
-        <li><a href="#achievements" class="mobile-nav-link" id="mobile-item-achievements"><i class="fa-solid fa-trophy"></i> Achievements</a></li>
-        <li><a href="#profiles" class="mobile-nav-link" id="mobile-item-profiles"><i class="fa-solid fa-address-card"></i> Coding Profiles</a></li>
-        <li><a href="#contact" class="mobile-nav-link" id="mobile-item-contact"><i class="fa-solid fa-envelope"></i> Contact</a></li>
-      </ul>
-      <div class="mobile-nav-footer">
-        <a href="#contact" class="btn btn-primary btn-block" id="mobile-hire-btn">Get In Touch</a>
-      </div>
-    </div>
-    <div id="mobile-nav-backdrop" class="mobile-nav-backdrop"></div>
-  </header>
-
-  <main>
-    <!-- ==================== HOME / HERO SECTION ==================== -->
-    <!-- STRICT COMPLIANCE: NO PROFILE PICTURE, AVATAR, OR CARTOON IMAGE IN HERO -->
-    <section id="home" class="hero-section">
-      <div class="hero-container">
-        <div class="hero-content">
-          <div class="hero-badge-tag" id="hero-badge">
-            <span class="badge-pulse"></span>
-            <span class="badge-text">Available for Software Engineering Roles & Internships</span>
-          </div>
-
-          <h1 class="hero-greeting">
-            Hello, World! I'm <br />
-            <span class="hero-name-gradient">GOPESH S</span>
-          </h1>
-
-          <h2 class="hero-typing-title">
-            I am a <span id="typing-text" class="typing-text-highlight"></span><span class="typing-cursor">|</span>
-          </h2>
-
-          <p class="hero-summary">
-            A passionate B.Tech Information Technology student (Expected May 2027) with deep technical expertise in <strong>Java</strong>, <strong>Python</strong>, <strong>SQL</strong>, <strong>Data Structures & Algorithms</strong>, and <strong>RESTful APIs</strong>. Experienced in engineering full-stack web applications and machine learning predictive systems with robust architecture.
-          </p>
-
-          <div class="hero-cta-group">
-            <a href="#projects" class="btn btn-primary" id="hero-view-projects-btn">
-              <i class="fa-solid fa-diagram-project"></i> View Projects
-            </a>
-            <button id="download-resume-hero-btn" class="btn btn-secondary">
-              <i class="fa-solid fa-file-arrow-down"></i> Resume
-            </button>
-            <a href="#contact" class="btn btn-outline">
-    <i class="fa-solid fa-envelope"></i>
-    Contact Me
-</a>
-          </div>
-
-          <div class="hero-socials">
-            <span class="socials-label">Connect with me:</span>
-            <div class="social-links-list">
-              <a href="https://github.com/Gopesh-S" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub Profile" id="social-github-hero">
-                <i class="fa-brands fa-github"></i>
-              </a>
-              <a href="https://www.linkedin.com/in/gopesh-s/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn Profile" id="social-linkedin-hero">
-                <i class="fa-brands fa-linkedin-in"></i>
-              </a>
-              <a href="https://leetcode.com/u/GOPESHMUHIL/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LeetCode Profile" id="social-leetcode-hero">
-                <i class="fa-solid fa-code"></i>
-              </a>
-              
-              <a href="mailto:gopeshmuhil@gmail.com" class="social-icon-btn" aria-label="Send Email" id="social-email-hero">
-                <i class="fa-solid fa-envelope"></i>
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Typography & Tech Graphic Component (NO AVATAR / NO PHOTO) -->
-        
-      </div>
-    </section>
-
-    <!-- ==================== ABOUT SECTION ==================== -->
-    <section id="about" class="section-padding about-section">
-      <div class="container">
-        <div class="section-header center">
-          <span class="section-subtitle">Get To Know Me</span>
-          <h2 class="section-title">About <span class="gradient-text">Gopesh S</span></h2>
-          <div class="section-divider"></div>
-        </div>
-
-        <div class="about-grid">
-          <!-- Column 1: Summary & Bio -->
-          <div class="about-bio-card glass-card">
-            <h3 class="card-heading"><i class="fa-solid fa-user-astronaut"></i> Career Objective & Summary</h3>
-            <p class="bio-text">
-              I am a results-driven <strong>Information Technology undergraduate</strong> at <em>Nandha Engineering College</em> with a solid academic foundation and practical engineering skills. My focus spans full-stack software development, REST API design, and machine learning application building.
-            </p>
-            <p class="bio-text">
-              Having solved over <strong>150+ algorithm and data structure problems</strong> across platforms like LeetCode, I prioritize writing clean, modular, and optimized code. I am eager to leverage my technical skill set in real-world software engineering roles to build scalable systems that deliver tangible value.
-            </p>
-
-            <div class="about-highlights-grid">
-              <div class="highlight-item">
-                <div class="highlight-icon"><i class="fa-solid fa-code-commit"></i></div>
-                <div class="highlight-info">
-                  <h4>150+ Problems</h4>
-                  <p>LeetCode DSA</p>
-                </div>
-              </div>
-              <div class="highlight-item">
-                <div class="highlight-icon"><i class="fa-solid fa-layer-group"></i></div>
-                <div class="highlight-info">
-                  <h4>Full Stack & ML</h4>
-                  <p>Web Systems & Predictive AI</p>
-                </div>
-              </div>
-              <div class="highlight-item">
-                <div class="highlight-icon"><i class="fa-solid fa-building-columns"></i></div>
-                <div class="highlight-info">
-                  <h4>B.Tech IT '27</h4>
-                  <p>Nandha Engineering College</p>
-                </div>
-              </div>
-              <div class="highlight-item">
-                <div class="highlight-icon"><i class="fa-solid fa-briefcase"></i></div>
-                <div class="highlight-info">
-                  <h4>2 Internships</h4>
-                  <p>Web Dev & UI/UX Design</p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Column 2: Personal Info & Quick Details -->
-          <div class="about-details-card glass-card">
-            <h3 class="card-heading"><i class="fa-solid fa-address-card"></i> Quick Information</h3>
-            
-            <ul class="info-list">
-              <li>
-                <span class="info-title"><i class="fa-solid fa-graduation-cap"></i> Education:</span>
-                <span class="info-value">B.Tech IT (2023 - 2027)</span>
-              </li>
-              <li>
-                <span class="info-title"><i class="fa-solid fa-location-dot"></i> Location:</span>
-                <span class="info-value">Tirupur, Tamilnadu, India</span>
-              </li>
-              <li>
-                <span class="info-title"><i class="fa-solid fa-envelope"></i> Email:</span>
-                <span class="info-value"><a href="mailto:gopeshmuhil@gmail.com">gopeshmuhil@gmail.com</a></span>
-              </li>
-              <li>
-                <span class="info-title"><i class="fa-solid fa-phone"></i> Phone:</span>
-                <span class="info-value"><a href="tel:+919976768999">+91 9976768999</a></span>
-              </li>
-              <li>
-                <span class="info-title"><i class="fa-solid fa-language"></i> Languages:</span>
-                <span class="info-value">English, Tamil</span>
-              </li>
-              <li>
-                <span class="info-title"><i class="fa-solid fa-heart"></i> Interests:</span>
-                <span class="info-value">Software Architecture, Open Source</span>
-              </li>
-            </ul>
-
-            <div class="about-actions">
-              <button id="download-resume-about-btn" class="btn btn-primary btn-block">
-                <i class="fa-solid fa-file-pdf"></i> Download Official Resume
-              </button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    
-
-    <!-- ==================== SKILLS SECTION ==================== -->
-    <section id="skills" class="section-padding skills-section">
-      <div class="container">
-        <div class="section-header center">
-          <span class="section-subtitle">Technical Proficiency</span>
-          <h2 class="section-title">My Technical <span class="gradient-text">Skills</span></h2>
-          <div class="section-divider"></div>
-        </div>
-
-        <div class="skills-categories-grid">
-          <!-- Programming Languages -->
-          <div class="skill-category-card glass-card">
-            <div class="category-header">
-              <div class="category-icon"><i class="fa-solid fa-code"></i></div>
-              <h3>Programming Languages</h3>
-            </div>
-            <div class="skill-items-list">
-              <div class="skill-bar-group">
-                <div class="skill-info">
-                  <span class="skill-name"><i class="fa-brands fa-java"></i> Java (Core & OOP)</span>
-                  <span class="skill-percent">90%</span>
-                </div>
-                <div class="skill-bar-bg"><div class="skill-bar-fill" data-progress="90%"></div></div>
-              </div>
-              <div class="skill-bar-group">
-                <div class="skill-info">
-                  <span class="skill-name"><i class="fa-brands fa-python"></i> Python (ML & Scripts)</span>
-                  <span class="skill-percent">85%</span>
-                </div>
-                <div class="skill-bar-bg"><div class="skill-bar-fill" data-progress="85%"></div></div>
-              </div>
-              <div class="skill-bar-group">
-                <div class="skill-info">
-                  <span class="skill-name"><i class="fa-solid fa-file-code"></i> C++</span>
-                  <span class="skill-percent">75%</span>
-                </div>
-                <div class="skill-bar-bg"><div class="skill-bar-fill" data-progress="75%"></div></div>
-              </div>
-              <div class="skill-bar-group">
-                <div class="skill-info">
-                  <span class="skill-name"><i class="fa-brands fa-js"></i> JavaScript (ES6+)</span>
-                  <span class="skill-percent">88%</span>
-                </div>
-                <div class="skill-bar-bg"><div class="skill-bar-fill" data-progress="88%"></div></div>
-              </div>
-              <div class="skill-bar-group">
-                <div class="skill-info">
-                  <span class="skill-name"><i class="fa-solid fa-database"></i> SQL (MySQL)</span>
-                  <span class="skill-percent">85%</span>
-                </div>
-                <div class="skill-bar-bg"><div class="skill-bar-fill" data-progress="85%"></div></div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Web Development & APIs -->
-          <div class="skill-category-card glass-card">
-            <div class="category-header">
-              <div class="category-icon"><i class="fa-solid fa-globe"></i></div>
-              <h3>Web Development & APIs</h3>
-            </div>
-            <div class="skill-items-list">
-              <div class="skill-bar-group">
-                <div class="skill-info">
-                  <span class="skill-name"><i class="fa-brands fa-html5"></i> HTML5 & CSS3</span>
-                  <span class="skill-percent">92%</span>
-                </div>
-                <div class="skill-bar-bg"><div class="skill-bar-fill" data-progress="92%"></div></div>
-              </div>
-              <div class="skill-bar-group">
-                <div class="skill-info">
-                  <span class="skill-name"><i class="fa-solid fa-network-wired"></i> RESTful APIs & HTTP</span>
-                  <span class="skill-percent">86%</span>
-                </div>
-                <div class="skill-bar-bg"><div class="skill-bar-fill" data-progress="86%"></div></div>
-              </div>
-              <div class="skill-bar-group">
-                <div class="skill-info">
-                  <span class="skill-name"><i class="fa-solid fa-brackets-curly"></i> JSON & Web Protocols</span>
-                  <span class="skill-percent">90%</span>
-                </div>
-                <div class="skill-bar-bg"><div class="skill-bar-fill" data-progress="90%"></div></div>
-              </div>
-              <div class="skill-bar-group">
-                <div class="skill-info">
-                  <span class="skill-name"><i class="fa-solid fa-figma"></i> Responsive UI / UX</span>
-                  <span class="skill-percent">88%</span>
-                </div>
-                <div class="skill-bar-bg"><div class="skill-bar-fill" data-progress="88%"></div></div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Machine Learning & Data Science -->
-          <div class="skill-category-card glass-card">
-            <div class="category-header">
-              <div class="category-icon"><i class="fa-solid fa-brain"></i></div>
-              <h3>Machine Learning & Data</h3>
-            </div>
-            <div class="skill-items-list">
-              <div class="skill-bar-group">
-                <div class="skill-info">
-                  <span class="skill-name"><i class="fa-solid fa-table"></i> Pandas & NumPy</span>
-                  <span class="skill-percent">82%</span>
-                </div>
-                <div class="skill-bar-bg"><div class="skill-bar-fill" data-progress="82%"></div></div>
-              </div>
-              <div class="skill-bar-group">
-                <div class="skill-info">
-                  <span class="skill-name"><i class="fa-solid fa-robot"></i> Scikit-Learn</span>
-                  <span class="skill-percent">80%</span>
-                </div>
-                <div class="skill-bar-bg"><div class="skill-bar-fill" data-progress="80%"></div></div>
-              </div>
-              <div class="skill-bar-group">
-                <div class="skill-info">
-                  <span class="skill-name"><i class="fa-solid fa-magnifying-glass-chart"></i> EDA & Preprocessing</span>
-                  <span class="skill-percent">85%</span>
-                </div>
-                <div class="skill-bar-bg"><div class="skill-bar-fill" data-progress="85%"></div></div>
-              </div>
-              <div class="skill-bar-group">
-                <div class="skill-info">
-                  <span class="skill-name"><i class="fa-solid fa-chart-column"></i> Power BI & Tableau</span>
-                  <span class="skill-percent">78%</span>
-                </div>
-                <div class="skill-bar-bg"><div class="skill-bar-fill" data-progress="78%"></div></div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Tools & Core Computer Science -->
-          <div class="skill-category-card glass-card">
-            <div class="category-header">
-              <div class="category-icon"><i class="fa-solid fa-gears"></i></div>
-              <h3>Tools & Core CS Concepts</h3>
-            </div>
-            <div class="skill-badge-cloud">
-              <span class="tech-tag"><i class="fa-solid fa-sitemap"></i> Data Structures & Algorithms</span>
-              <span class="tech-tag"><i class="fa-solid fa-cube"></i> Object-Oriented Programming (OOP)</span>
-              <span class="tech-tag"><i class="fa-solid fa-database"></i> DBMS & SQL Optimization</span>
-              <span class="tech-tag"><i class="fa-solid fa-computer"></i> Operating Systems</span>
-              <span class="tech-tag"><i class="fa-solid fa-network-wired"></i> Computer Networks</span>
-              <span class="tech-tag"><i class="fa-brands fa-git-alt"></i> Git & GitHub</span>
-              <span class="tech-tag"><i class="fa-brands fa-docker"></i> Docker (Basic)</span>
-              <span class="tech-tag"><i class="fa-brands fa-linux"></i> Linux OS</span>
-              <span class="tech-tag"><i class="fa-solid fa-code"></i> VS Code</span>
-              <span class="tech-tag"><i class="fa-solid fa-book-open"></i> Jupyter & Colab</span>
-              <span class="tech-tag"><i class="fa-solid fa-cloud"></i> Cloud Concepts (AWS/GCP)</span>
-              <span class="tech-tag"><i class="fa-solid fa-people-group"></i> Analytical & Communication</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== PROJECTS SECTION ==================== -->
-    <section id="projects" class="section-padding projects-section">
-      <div class="container">
-        <div class="section-header center">
-          <span class="section-subtitle">Portfolio Highlights</span>
-          <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
-          <div class="section-divider"></div>
-        </div>
-
-        <!-- Category Filters -->
-        <div class="project-filters" role="tablist" aria-label="Project Categories">
-          <button class="filter-btn active" data-filter="all" id="filter-btn-all" role="tab" aria-selected="true">All Projects</button>
-          <button class="filter-btn" data-filter="web" id="filter-btn-web" role="tab" aria-selected="false">Full-Stack Web</button>
-          <button class="filter-btn" data-filter="ml" id="filter-btn-ml" role="tab" aria-selected="false">Machine Learning</button>
-          <button class="filter-btn" data-filter="future" id="filter-btn-future" role="tab" aria-selected="false">Future Innovations</button>
-        </div>
-
-        <!-- Project Cards Grid -->
-        <div class="projects-grid">
-          <!-- Project 1: Car Service Management System -->
-          <div class="project-card glass-card" data-category="web" id="project-card-car-service">
-            <div class="project-banner project-banner-car">
-              <div class="project-status-badge">Completed</div>
-              <div class="project-banner-overlay">
-                <i class="fa-solid fa-car-wrench banner-icon"></i>
-              </div>
-            </div>
-            <div class="project-content">
-              <div class="project-category-tag"><i class="fa-solid fa-laptop-code"></i> Full Stack Web Application</div>
-              <h3 class="project-title">Car Service Management System</h3>
-              <p class="project-desc">
-                A comprehensive full-stack vehicle service management application built to streamline customer appointments, service status tracking, and database operations.
-              </p>
-
-              <div class="project-tech-stack">
-                <span class="stack-tag">HTML5</span>
-                <span class="stack-tag">CSS3</span>
-                <span class="stack-tag">JavaScript</span>
-                <span class="stack-tag">SQL</span>
-                <span class="stack-tag">REST APIs</span>
-              </div>
-
-              <div class="project-highlights-box">
-                <div class="highlight-point"><strong>Features:</strong> Appointment booking, customer records management, service history tracking.</div>
-                <div class="highlight-point"><strong>Challenges:</strong> Optimizing SQL database queries and ensuring responsive cross-browser UI.</div>
-                <div class="highlight-point"><strong>Results:</strong> Reduced service booking lead time by 40% and simplified workflow.</div>
-              </div>
-
-              <div class="project-card-footer">
-                <button class="btn btn-primary btn-sm quick-view-btn" data-project="car-service" id="quick-view-car-service">
-                  <i class="fa-solid fa-circle-info"></i> Quick View
-                </button>
-                <a href="https://github.com/Gopesh-S" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" id="github-car-service">
-                  <i class="fa-brands fa-github"></i> Code
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Project 2: Fraud Detection using Machine Learning -->
-          <div class="project-card glass-card" data-category="ml" id="project-card-fraud">
-            <div class="project-banner project-banner-fraud">
-              <div class="project-status-badge">Completed</div>
-              <div class="project-banner-overlay">
-                <i class="fa-solid fa-shield-halved banner-icon"></i>
-              </div>
-            </div>
-            <div class="project-content">
-              <div class="project-category-tag"><i class="fa-solid fa-brain"></i> Machine Learning</div>
-              <h3 class="project-title">Fraud Detection using Machine Learning</h3>
-              <p class="project-desc">
-                An intelligent financial security system that identifies suspicious transactions in real time using predictive machine learning algorithms and statistical data preprocessing.
-              </p>
-
-              <div class="project-tech-stack">
-                <span class="stack-tag">Python</span>
-                <span class="stack-tag">SQL</span>
-                <span class="stack-tag">Pandas</span>
-                <span class="stack-tag">NumPy</span>
-                <span class="stack-tag">Scikit-learn</span>
-              </div>
-
-              <div class="project-highlights-box">
-                <div class="highlight-point"><strong>Features:</strong> Automated feature engineering, outlier detection, predictive risk scoring.</div>
-                <div class="highlight-point"><strong>Challenges:</strong> Managing severe class imbalance in financial transaction datasets.</div>
-                <div class="highlight-point"><strong>Results:</strong> Achieved high precision and recall on fraud detection benchmarks.</div>
-              </div>
-
-              <div class="project-card-footer">
-                <button class="btn btn-primary btn-sm quick-view-btn" data-project="fraud-detection" id="quick-view-fraud">
-                  <i class="fa-solid fa-circle-info"></i> Quick View
-                </button>
-                <a href="https://github.com/Gopesh-S" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" id="github-fraud">
-                  <i class="fa-brands fa-github"></i> Code
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Project 3: Crime Hotspot Detection -->
-          
-
-          <!-- Project 4: Food Spoilage Detection -->
-          
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== EDUCATION SECTION ==================== -->
-    <section id="education" class="section-padding education-section">
-      <div class="container">
-        <div class="section-header center">
-          <span class="section-subtitle">Academic Journey</span>
-          <h2 class="section-title">Education & <span class="gradient-text">Qualifications</span></h2>
-          <div class="section-divider"></div>
-        </div>
-
-        <div class="timeline-wrapper">
-          <!-- B.Tech Degree -->
-          <div class="timeline-item">
-            <div class="timeline-dot"><i class="fa-solid fa-graduation-cap"></i></div>
-            <div class="timeline-content glass-card">
-              <div class="timeline-date"><i class="fa-solid fa-calendar-days"></i> 2023 - Expected May 2027</div>
-              <h3 class="timeline-title">Bachelor of Technology in Information Technology</h3>
-              <h4 class="timeline-institution"><i class="fa-solid fa-building-columns"></i> Nandha Engineering College, Erode</h4>
-              <div class="timeline-grade-badge">
-                <span class="badge-label">CGPA:</span>
-                <span class="badge-value">7.5 / 10.0</span>
-              </div>
-              <p class="timeline-desc">
-                Specializing in Core Computer Science, Software Development, Database Management Systems, Data Structures & Algorithms, Computer Networks, and Machine Learning.
-              </p>
-            </div>
-          </div>
-
-          <!-- Diploma CSE -->
-          <div class="timeline-item">
-            <div class="timeline-dot"><i class="fa-solid fa-school"></i></div>
-            <div class="timeline-content glass-card">
-              <div class="timeline-date"><i class="fa-solid fa-calendar-days"></i> Completed</div>
-              <h3 class="timeline-title">Diploma in Computer Science Engineering</h3>
-              <h4 class="timeline-institution"><i class="fa-solid fa-building-columns"></i> Nandha Polytechnic College</h4>
-              <div class="timeline-grade-badge">
-                <span class="badge-label">Percentage:</span>
-                <span class="badge-value">82%</span>
-              </div>
-              <p class="timeline-desc">
-                Foundational studies in programming logic, hardware concepts, web fundamentals, C, C++, database basics, and software design principles.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== EXPERIENCE SECTION ==================== -->
-    <section id="experience" class="section-padding experience-section">
-      <div class="container">
-        <div class="section-header center">
-          <span class="section-subtitle">Industry Exposure</span>
-          <h2 class="section-title">Internship <span class="gradient-text">Experience</span></h2>
-          <div class="section-divider"></div>
-        </div>
-
-        <div class="experience-grid">
-          <!-- Internship 1: CYFOTOK INFOSEC -->
-          <div class="experience-card glass-card">
-            <div class="exp-header">
-              <div class="exp-role-badge"><i class="fa-solid fa-laptop-code"></i> Web Development Intern</div>
-              <div class="exp-date"><i class="fa-solid fa-clock"></i> June 2025 (15 Days)</div>
-            </div>
-            <h3 class="exp-company"><i class="fa-solid fa-building"></i> CYFOTOK INFOSEC</h3>
-            <p class="exp-location"><i class="fa-solid fa-location-dot"></i> Coimbatore, Tamilnadu, India</p>
-
-            <ul class="exp-bullet-list">
-              <li>Developed clean, high-performance responsive web pages using standard HTML5, CSS3, and JavaScript (ES6).</li>
-              <li>Identified, isolated, and debugged cross-browser UI/UX rendering issues, improving mobile view responsiveness.</li>
-              <li>Collaborated with senior developers to integrate frontend layout components with backend service workflows.</li>
-            </ul>
-
-            <div class="exp-tech-tags">
-              <span class="tech-tag">HTML5</span>
-              <span class="tech-tag">CSS3</span>
-              <span class="tech-tag">JavaScript</span>
-              <span class="tech-tag">UI Debugging</span>
-            </div>
-          </div>
-
-          <!-- Internship 2: EROSPARK -->
-          <div class="experience-card glass-card">
-            <div class="exp-header">
-              <div class="exp-role-badge"><i class="fa-solid fa-pen-nib"></i> UI & UX Design Intern</div>
-              <div class="exp-date"><i class="fa-solid fa-clock"></i> Dec 2025 (15 Days)</div>
-            </div>
-            <h3 class="exp-company"><i class="fa-solid fa-building"></i> EROSPARK</h3>
-            <p class="exp-location"><i class="fa-solid fa-location-dot"></i> Erode, Tamilnadu, India</p>
-
-            <ul class="exp-bullet-list">
-              <li>Crafted interactive wireframes, user flow diagrams, and UI prototypes using Figma.</li>
-              <li>Partnered closely with engineering teams to translate functional requirements into intuitive, accessible user interfaces.</li>
-              <li>Conduct user testing feedback loops to refine design consistency, color hierarchy, and typography alignment.</li>
-            </ul>
-
-            <div class="exp-tech-tags">
-              <span class="tech-tag">Figma</span>
-              <span class="tech-tag">Wireframing</span>
-              <span class="tech-tag">UI/UX Design</span>
-              <span class="tech-tag">User Flows</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== CERTIFICATIONS SECTION ==================== -->
-    <section id="certifications" class="section-padding certifications-section">
-      <div class="container">
-        <div class="section-header center">
-          <span class="section-subtitle">Verified Accomplishments</span>
-          <h2 class="section-title">Certifications & <span class="gradient-text">Badges</span></h2>
-          <div class="section-divider"></div>
-        </div>
-
-        <div class="certifications-grid">
-          <!-- Cert 1 -->
-          <div class="cert-card glass-card">
-            <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
-            <h3 class="cert-title">HP Course Certification</h3>
-            <p class="cert-issuer"><i class="fa-solid fa-certificate"></i> Verified Technical Assessment</p>
-            <p class="cert-desc">Technical training covering Core Java, OOP, collections, and algorithmic problem-solving.</p>
-            <button class="btn btn-outline btn-sm cert-preview-btn" data-cert="Certificate/hpcourse.jpg">
-              <i class="fa-solid fa-eye"></i>
-              View Certificate
-            </button>
-          </div>
-
-          <!-- Cert 2 -->
-          <div class="cert-card glass-card">
-            <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
-            <h3 class="cert-title">NPTEL 1 Certification</h3>
-            <p class="cert-issuer"><i class="fa-solid fa-certificate"></i> Verified Technical Assessment</p>
-            <p class="cert-desc">	Completed NPTEL coursework with strong technical and programming fundamentals.</p>
-            <button class="btn btn-outline btn-sm cert-preview-btn" data-cert="Certificate/nptel1result.jpg">
-              <i class="fa-solid fa-eye"></i>
-              View Certificate
-            </button>
-          </div>
-
-          <!-- Cert 3 -->
-          <div class="cert-card glass-card">
-            <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
-            <h3 class="cert-title">NPTEL 2 Certification</h3>
-            <p class="cert-issuer"><i class="fa-solid fa-certificate"></i> Verified Technical Assessment</p>
-            <p class="cert-desc">Developed technical knowledge through structured NPTEL coursework and assessment.</p>
-            <button class="btn btn-outline btn-sm cert-preview-btn" data-cert="Certificate/nptel2result.jpg">
-              <i class="fa-solid fa-eye"></i>
-              View Certificate
-            </button>
-          </div>
-
-          <!-- Cert 4 -->
-          <div class="cert-card glass-card">
-            <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
-            <h3 class="cert-title">NPTEL 3 Certification</h3>
-            <p class="cert-issuer"><i class="fa-solid fa-certificate"></i> Verified Technical Assessment</p>
-            <p class="cert-desc">Strengthened programming and problem-solving skills through NPTEL coursework.</p>
-            <button class="btn btn-outline btn-sm cert-preview-btn" data-cert="Certificate/nptel3result.jpg">
-              <i class="fa-solid fa-eye"></i>
-              View Certificate
-            </button>
-          </div>
-
-          <!-- Cert 4 -->
-          <div class="cert-card glass-card">
-            <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
-            <h3 class="cert-title">NPTEL 4 Certification</h3>
-            <p class="cert-issuer"><i class="fa-solid fa-certificate"></i> Verified Technical Assessment</p>
-            <p class="cert-desc">Enhanced technical expertise through NPTEL learning and assessments.</p>
-            <button class="btn btn-outline btn-sm cert-preview-btn" data-cert="Certificate/nptel4result.jpg">
-              <i class="fa-solid fa-eye"></i>
-              View Certificate </button>
-          </div>
-
-          <!-- Cert 5 -->
-          <div class="cert-card glass-card">
-            <div class="cert-icon"><i class="fa-solid fa-shield-halved"></i></div>
-            <h3 class="cert-title">CYFOTOK Web Development Completion</h3>
-            <p class="cert-issuer"><i class="fa-solid fa-building"></i> CYFOTOK INFOSEC</p>
-            <p class="cert-desc">Hands-on practical training certificate in responsive web architecture, HTML5, CSS3, and JavaScript debugging.</p>
-            <button class="btn btn-outline btn-sm cert-preview-btn" data-cert="Certificate/cyfotak.jpeg">
-              <i class="fa-solid fa-eye"></i>
-              View Certificate </button>
-          </div>
-
-          <!-- Cert 6 -->
-          <div class="cert-card glass-card">
-            <div class="cert-icon"><i class="fa-solid fa-palette"></i></div>
-            <h3 class="cert-title">EROSPARK UI/UX Design Professional</h3>
-            <p class="cert-issuer"><i class="fa-solid fa-building"></i> EROSPARK</p>
-            <p class="cert-desc">Validation in user interface prototyping, Figma workflow execution, wireframing, and design system fundamentals.</p>
-            <button class="btn btn-outline btn-sm cert-preview-btn" data-cert="Certificate/erospark.jpeg">
-              <i class="fa-solid fa-eye"></i>
-              View Certificate </button>
-          </div>
-
-          <!-- Cert 4 -->
-          
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== ACHIEVEMENTS SECTION ==================== -->
-    <section id="achievements" class="section-padding achievements-section">
-      <div class="container">
-        <div class="section-header center">
-          <span class="section-subtitle">Metrics & Milestones</span>
-          <h2 class="section-title">Key <span class="gradient-text">Achievements</span></h2>
-          <div class="section-divider"></div>
-        </div>
-
-        <!-- Animated Counter Grid -->
-        <div class="counters-grid">
-          <div class="counter-card glass-card">
-            <div class="counter-icon"><i class="fa-solid fa-code"></i></div>
-            <div class="counter-number" data-target="150">0</div>
-            <div class="counter-plus">+</div>
-            <h3 class="counter-title">Coding Problems Solved</h3>
-            <p class="counter-sub">LeetCode DSA</p>
-          </div>
-
-          <div class="counter-card glass-card">
-            <div class="counter-icon"><i class="fa-solid fa-diagram-project"></i></div>
-            <div class="counter-number" data-target="2">0</div>
-            <div class="counter-plus">+</div>
-            <h3 class="counter-title">Engineering Projects</h3>
-            <p class="counter-sub">Full Stack & ML Systems</p>
-          </div>
-
-          <div class="counter-card glass-card">
-            <div class="counter-icon"><i class="fa-solid fa-briefcase"></i></div>
-            <div class="counter-number" data-target="2">0</div>
-            <div class="counter-plus"></div>
-            <h3 class="counter-title">Industry Internships</h3>
-            <p class="counter-sub">Web Dev & UI/UX Design</p>
-          </div>
-
-          <div class="counter-card glass-card">
-            <div class="counter-icon"><i class="fa-solid fa-certificate"></i></div>
-            <div class="counter-number" data-target="7">0</div>
-            <div class="counter-plus">+</div>
-            <h3 class="counter-title">Certifications</h3>
-            <p class="counter-sub">Java, Web & Data Science</p>
-          </div>
-        </div>
-
-        <div class="achievements-highlights-box glass-card margin-top-lg">
-          <h3 class="box-title"><i class="fa-solid fa-star"></i> Technical Distinction Highlights</h3>
-          <ul class="bullet-list-check">
-            <li><strong>Data Structures & Optimization:</strong> Solved 150+ DSA problems with strong command over time/space complexity tradeoffs.</li>
-            <li><strong>Predictive Analytics:</strong> Hands-on experience in feature engineering, missing value imputation, and model evaluation for fraud analytics.</li>
-            <li><strong>Full-Stack Integration:</strong> Demonstrated capacity to design relational database schemas (MySQL) and connect them seamlessly with web interfaces.</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== CODING PROFILES SECTION ==================== -->
-    <section id="profiles" class="section-padding profiles-section">
-      <div class="container">
-        <div class="section-header center">
-          <span class="section-subtitle">Coding Presence</span>
-          <h2 class="section-title">Coding & <span class="gradient-text">Profiles</span></h2>
-          <div class="section-divider"></div>
-        </div>
-
-        <div class="profiles-grid">
-          <!-- GitHub Card -->
-          <div class="profile-card glass-card">
-            <div class="profile-icon icon-github"><i class="fa-brands fa-github"></i></div>
-            <h3 class="profile-name">GitHub</h3>
-            <p class="profile-desc">Explore open-source repositories, project commits, vehicle service codebases, and ML detection notebooks.</p>
-            <a href="https://github.com/Gopesh-S" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm btn-block" id="profile-link-github">
-              <i class="fa-brands fa-github"></i> Visit GitHub Profile
-            </a>
-          </div>
-
-          <!-- LinkedIn Card -->
-          <div class="profile-card glass-card">
-            <div class="profile-icon icon-linkedin"><i class="fa-brands fa-linkedin-in"></i></div>
-            <h3 class="profile-name">LinkedIn</h3>
-            <p class="profile-desc">Connect professionally, review academic milestones, internship recommendations, and career updates.</p>
-            <a href="https://www.linkedin.com/in/gopesh-s/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm btn-block" id="profile-link-linkedin">
-              <i class="fa-brands fa-linkedin"></i> Connect on LinkedIn
-            </a>
-          </div>
-
-          <!-- LeetCode Card -->
-          <div class="profile-card glass-card">
-            <div class="profile-icon icon-leetcode"><i class="fa-solid fa-code"></i></div>
-            <h3 class="profile-name">LeetCode</h3>
-            <p class="profile-desc">Track algorithmic problem solving, array manipulations, dynamic programming, and data structure challenges.</p>
-            <a href="https://leetcode.com/u/GOPESHMUHIL/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm btn-block" id="profile-link-leetcode">
-              <i class="fa-solid fa-terminal"></i> View LeetCode Profile
-            </a>
-          </div>
-
-          <!-- HackerRank Card -->
-          
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== RESUME SECTION ==================== -->
-    <section id="resume-section" class="section-padding resume-section">
-      <div class="container">
-        <div class="section-header center">
-          <span class="section-subtitle">Recruiter Resource</span>
-          <h2 class="section-title">Official <span class="gradient-text">Resume</span></h2>
-          <div class="section-divider"></div>
-        </div>
-
-        <div class="resume-card-box glass-card">
-          <div class="resume-header">
-            <div class="resume-info">
-              <h3><i class="fa-solid fa-file-pdf"></i> Gopesh_S_Software_Engineer_Resume.pdf</h3>
-              <p>Updated for Software Engineer & Full Stack / ML Internship Roles (May 2027 Batch)</p>
-            </div>
-            <div class="resume-actions">
-              <button id="view-resume-modal-btn" class="btn btn-secondary">
-                <i class="fa-solid fa-eye"></i> Quick View
-              </button>
-              <button id="download-resume-main-btn" class="btn btn-primary">
-                <i class="fa-solid fa-download"></i> Download Resume
-              </button>
-            </div>
-          </div>
-
-          <div class="resume-highlights-grid">
-            <div class="res-item">
-              <span class="res-label">Degree</span>
-              <span class="res-val">B.Tech IT (Expected 2027)</span>
-            </div>
-            <div class="res-item">
-              <span class="res-label">Institution</span>
-              <span class="res-val">Nandha Engineering College</span>
-            </div>
-            <div class="res-item">
-              <span class="res-label">Key Stack</span>
-              <span class="res-val">Java, Python, SQL, REST APIs</span>
-            </div>
-            <div class="res-item">
-              <span class="res-label">DSA Score</span>
-              <span class="res-val">150+ Problems Solved</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== CONTACT SECTION ==================== -->
-    <section id="contact" class="section-padding contact-section">
-      <div class="container">
-        <div class="section-header center">
-          <span class="section-subtitle">Let's Connect</span>
-          <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
-          <div class="section-divider"></div>
-        </div>
-
-        <div class="contact-grid">
-          <!-- Contact Info Cards -->
-          <div class="contact-info-column">
-            <div class="contact-info-card glass-card">
-              <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
-              <div class="contact-details">
-                <h4>Location</h4>
-                <p>Tirupur, Tamilnadu, India</p>
-              </div>
-            </div>
-
-            <div class="contact-info-card glass-card">
-              <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
-              <div class="contact-details">
-                <h4>Email Address</h4>
-                <p><a href="mailto:gopeshmuhil@gmail.com">gopeshmuhil@gmail.com</a></p>
-              </div>
-            </div>
-
-            <div class="contact-info-card glass-card">
-              <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
-              <div class="contact-details">
-                <h4>Phone Number</h4>
-                <p><a href="tel:+919976768999">+91 9976768999</a></p>
-              </div>
-            </div>
-
-            <div class="contact-info-card glass-card">
-              <div class="contact-icon"><i class="fa-solid fa-user-check"></i></div>
-              <div class="contact-details">
-                <h4>Status</h4>
-                <p>Open for Software Engineer Internships & Full-time opportunities</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Professional Contact Form -->
-          <div class="contact-form-card glass-card">
-            <h3 class="form-title"><i class="fa-solid fa-paper-plane"></i> Send Me a Message</h3>
-            <p class="form-sub">Have a role, opportunity, or project inquiry? Feel free to reach out directly.</p>
-
-            <form id="portfolio-contact-form" class="portfolio-contact-form" novalidate>
-              <div class="form-group">
-                <label for="contact-name">Full Name <span class="required">*</span></label>
-                <div class="input-wrapper">
-                  <i class="fa-solid fa-user input-icon"></i>
-                  <input type="text" id="contact-name" name="name" class="form-input" placeholder="e.g., Sarah Jenkins" required />
-                </div>
-                <span class="error-msg" id="name-error">Please enter your full name</span>
-              </div>
-
-              <div class="form-group">
-                <label for="contact-email">Email Address <span class="required">*</span></label>
-                <div class="input-wrapper">
-                  <i class="fa-solid fa-envelope input-icon"></i>
-                  <input type="email" id="contact-email" name="email" class="form-input" placeholder="e.g., sarah@company.com" required />
-                </div>
-                <span class="error-msg" id="email-error">Please enter a valid email address</span>
-              </div>
-
-              <div class="form-group">
-                <label for="contact-subject">Subject <span class="required">*</span></label>
-                <div class="input-wrapper">
-                  <i class="fa-solid fa-heading input-icon"></i>
-                  <input type="text" id="contact-subject" name="subject" class="form-input" placeholder="e.g., Software Engineering Internship Interview" required />
-                </div>
-                <span class="error-msg" id="subject-error">Please enter a message subject</span>
-              </div>
-
-              <div class="form-group">
-                <label for="contact-message">Message <span class="required">*</span></label>
-                <div class="input-wrapper">
-                  <i class="fa-solid fa-comment-dots input-icon textarea-icon"></i>
-                  <textarea id="contact-message" name="message" class="form-input form-textarea" rows="4" placeholder="Type your message here..." required></textarea>
-                </div>
-                <span class="error-msg" id="message-error">Message must be at least 10 characters</span>
-              </div>
-
-              <button type="submit" id="submit-contact-btn" class="btn btn-primary btn-block">
-                <i class="fa-solid fa-paper-plane"></i> Send Message
-              </button>
-            </form>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- ==================== FOOTER ==================== -->
-  <footer class="main-footer">
-    <div class="container">
-      <div class="footer-top">
-        <div class="footer-brand">
-          <a href="#home" class="footer-logo">
-            
-            <span>Gopesh </span>
-          </a>
-          <p class="footer-tagline">Building robust full-stack software systems and machine learning applications with engineering precision.</p>
-        </div>
-
-        <div class="footer-links-group">
-          <h4 class="footer-heading">Quick Links</h4>
-          <ul class="footer-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#education">Education</a></li>
-            <li><a href="#experience">Experience</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-links-group">
-          <h4 class="footer-heading">Connect</h4>
-          <ul class="footer-links">
-            <li><a href="https://github.com/Gopesh-S" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> GitHub</a></li>
-            <li><a href="https://www.linkedin.com/in/gopesh-s/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin"></i> LinkedIn</a></li>
-            <li><a href="https://leetcode.com/u/GOPESHMUHIL/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-code"></i> LeetCode</a></li>
-            
-          </ul>
-        </div>
-      </div>
-
-      <div class="footer-bottom">
-        <p class="copyright-text">&copy; 2026 Gopesh S. All Rights Reserved. Crafted with clean HTML5, CSS3 & JS.</p>
-        <button id="back-to-top-btn" class="back-to-top-btn" aria-label="Back to top">
-          <i class="fa-solid fa-arrow-up"></i>
-        </button>
-      </div>
-    </div>
-  </footer>
-
-  <!-- ==================== MODALS ==================== -->
-  <!-- Project Quick View Modal -->
-  <div id="project-modal" class="modal-overlay" aria-hidden="true" role="dialog" aria-labelledby="modal-project-title">
-    <div class="modal-container glass-card">
-      <button id="close-project-modal" class="modal-close-btn" aria-label="Close Project Modal">
-        <i class="fa-solid fa-xmark"></i>
-      </button>
-      <div id="project-modal-body" class="modal-body">
-        <!-- Dynamically injected via script.js -->
-      </div>
-    </div>
-  </div>
-
-  <!-- =========================================
-     CERTIFICATE IMAGE VIEWER
-========================================= -->
-
-<div id="certificateModal" class="certificate-modal">
-
-    <div class="certificate-modal-content">
-
-        <!-- Close Button -->
-        <button
-            id="certificateClose"
-            class="certificate-close"
-            aria-label="Close certificate">
-
-            <i class="fa-solid fa-xmark"></i>
-
-        </button>
-
-        <!-- Certificate Image -->
-        <div class="certificate-image-container">
-
-            <img
-                id="certificateImage"
-                src=""
-                alt="Certificate Preview">
-
-        </div>
-
-        <!-- Bottom Actions -->
-        <div class="certificate-actions">
-
-            <a
-                id="certificateDownload"
-                href="#"
-                download
-                class="btn btn-primary">
-
-                <i class="fa-solid fa-download"></i>
-                Download Certificate
-
-            </a>
-
-        </div>
-
-    </div>
-
-</div>
-
-  <!-- Resume Preview Modal -->
-  <div id="resume-modal" class="modal-overlay" aria-hidden="true" role="dialog" aria-labelledby="modal-resume-title">
-    <div class="modal-container glass-card modal-large">
-      <button id="close-resume-modal" class="modal-close-btn" aria-label="Close Resume Modal">
-        <i class="fa-solid fa-xmark"></i>
-      </button>
-      <div class="modal-body">
-        <h3 id="modal-resume-title" class="modal-heading"><i class="fa-solid fa-file-pdf"></i> Resume Preview - Gopesh S</h3>
-        <div class="resume-preview-document">
-          <div class="res-doc-header">
-            <h2>GOPESH S</h2>
-            <p class="res-subtitle">SOFTWARE ENGINEER | B.Tech IT '27</p>
-            <p class="res-contact">
-              +91 9976768999 | gopeshmuhil@gmail.com | Tirupur, Tamilnadu, India
-            </p>
-          </div>
-
-          <div class="res-doc-section">
-            <h4>PROFESSIONAL SUMMARY</h4>
-            <p>B.Tech Information Technology student (2027) with strong knowledge of Java, Python, SQL, Data Structures & Algorithms, and REST APIs. Passionate about software engineering, enterprise application development, AI/ML, and problem solving, with hands-on experience building full-stack and machine learning projects.</p>
-          </div>
-
-          <div class="res-doc-section">
-            <h4>EDUCATION</h4>
-            <p><strong>Bachelor of Technology in Information Technology</strong> - Nandha Engineering College | CGPA: 7.5 | Expected: May 2027</p>
-            <p><strong>Diploma in Computer Science Engineering</strong> - Nandha Polytechnic College | Percentage: 82%</p>
-          </div>
-
-          <div class="res-doc-section">
-            <h4>TECHNICAL SKILLS</h4>
-            <p><strong>Languages:</strong> Java, Python, C++, JavaScript, SQL</p>
-            <p><strong>Web & Database:</strong> HTML5, CSS3, REST APIs, HTTP Methods, JSON, MySQL</p>
-            <p><strong>Core CS & Tools:</strong> Data Structures & Algorithms, OOP, DBMS, Git, GitHub, Docker, Linux, VS Code</p>
-            <p><strong>Machine Learning:</strong> Pandas, NumPy, Scikit-learn, EDA, Preprocessing, Power BI, Tableau</p>
-          </div>
-
-          <div class="res-doc-section">
-            <h4>PROJECTS</h4>
-            <p><strong>Car Service Management System (Full Stack Web Application):</strong> Developed full-stack vehicle service app using HTML, CSS, JS, SQL, REST APIs. Optimized booking & database efficiency.</p>
-            <p><strong>Fraud Detection using Machine Learning:</strong> Financial fraud detection system using Python, SQL, Pandas, NumPy, Scikit-learn with predictive transaction classification.</p>
-          </div>
-
-          <div class="res-doc-section">
-            <h4>INTERNSHIP EXPERIENCE</h4>
-            <p><strong>CYFOTOK INFOSEC (Web Development Intern):</strong> June 2025 (15 Days) - Responsive UI development and debugging.</p>
-            <p><strong>EROSPARK (UI & UX Design Intern):</strong> Dec 2025 (15 Days) - Wireframing and Figma prototype designs.</p>
-          </div>
-
-          <div class="res-doc-section">
-            <h4>ACHIEVEMENTS</h4>
-            <p>• Solved 150+ coding problems on LeetCode in Java and Data Structures.</p>
-          </div>
-        </div>
-        <div class="modal-footer-actions">
-          <button id="download-modal-resume-btn" class="btn btn-primary"><i class="fa-solid fa-download"></i> Download Resume PDF</button>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Toast Notification Box -->
-  <div id="toast-notification" class="toast-notification" role="status" aria-live="polite">
-    <i class="fa-solid fa-circle-check toast-icon" id="toast-icon"></i>
-    <span id="toast-message" class="toast-message">Message sent successfully!</span>
-  </div>
-
-  <!-- Scripts -->
-  <script src="js/theme.js"></script>
-  <script
-    type="text/javascript"
-    src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
-</script>
-
-<script src="js/contact.js"></script>
-  
-  <script src="js/script.js"></script>
-</body>
-</html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gopesh_S Portfolio</title>
+<meta name="theme-color" content="#FFFFFF">
+<meta property="og:title" content="Gopesh_S Portfolio"><meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTgiIGZpbGw9IiMxNzE3MTciLz48cGF0aCBkPSJNMTQgMjMgNiAzMmw4IDlNNTAgMjNsOCA5LTggOSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjQTY2QkZGIiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik00MC41IDI0LjJBMTIuNSAxMi41IDAgMSAwIDQzLjUgMzMuNUgzMyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkZGMjFBIiBzdHJva2Utd2lkdGg9IjUuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PC9zdmc+"><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+<meta name="description" content="Gopesh S — Data Analyst and Software Developer. B.Tech IT '27. SQL, Python, Power BI, Java and web development.">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+/* Palette: Lemon #FFF21A · Charcoal #171717 · Lavender #A66BFF · Canvas #FFFFFF. Change in :root. */
+:root{--lemon:#FFF21A;--ink:#171717;--lav:#A66BFF;--bg:#FFFFFF;--soft:#F4EDFF;--mut:#4a4a4a;--head:'Plus Jakarta Sans',system-ui,sans-serif;--body:'Inter',system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#171717;--ink:#FFFFFF;--soft:#241c33;--mut:#c9c9c9;--card:#222}}
+html{scroll-behavior:smooth;scroll-padding-top:80px}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.65 var(--body);overflow-x:hidden}
+h1,h2,h3,h4{font-family:var(--head);line-height:1.1;margin:0 0 .5em}
+h1{font-size:clamp(2.4rem,8vw,5.2rem)}h2{font-size:clamp(1.8rem,4.5vw,3rem)}h3{font-size:1.3rem}p{margin:0 0 1em}
+a{color:inherit}.mut{color:var(--mut)}
+:focus-visible{outline:3px solid var(--lav);outline-offset:3px}
+.w{max-width:1100px;margin:0 auto;padding:0 1.25rem}section{padding:5rem 0}
+.eb{display:inline-block;background:var(--lemon);color:#171717;font:700 .8rem var(--head);padding:.25rem .7rem;border:2px solid #171717;text-transform:uppercase;letter-spacing:.06em;margin-bottom:1rem}
+.hl{background:linear-gradient(transparent 60%,var(--lemon) 60%);color:var(--ink)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .hl{color:var(--ink)}}
+.btn{display:inline-block;font:700 1rem var(--head);padding:.75rem 1.4rem;border:2px solid #171717;background:var(--lemon);color:#171717;text-decoration:none;box-shadow:4px 4px 0 #171717;cursor:pointer;transition:.15s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 #171717}.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 #171717}
+.btn.lv{background:var(--lav)}.btn.out{background:var(--bg);color:var(--ink);border-color:var(--ink);box-shadow:4px 4px 0 var(--lav)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .btn{box-shadow:4px 4px 0 var(--lav)}}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--bg);border-bottom:2px solid var(--ink);padding-top:env(safe-area-inset-top,0px)}
+.nv{display:flex;align-items:center;justify-content:space-between;height:64px;gap:1rem}
+.lg{font:700 1.4rem var(--head);text-decoration:none}.lg span{background:var(--lemon);color:#171717;padding:0 .3rem}
+.lk{display:flex;gap:1rem;align-items:center;overflow-x:auto;scrollbar-width:none}
+.lk a{font-size:.85rem;font-weight:500;text-decoration:none;white-space:nowrap;padding:.2rem 0;border-bottom:3px solid transparent}.lk a:hover,.lk a.on{border-color:var(--lav)}
+.bg{display:none;background:var(--lemon);color:#171717;border:2px solid #171717;font-size:1.2rem;padding:.2rem .7rem;cursor:pointer}
+@media(max-width:1000px){.lk a:not(.btn){display:none}.bg{display:block}.lk.o{position:fixed;inset:64px 0 0;background:var(--bg);flex-direction:column;justify-content:center;gap:1.4rem}.lk.o a:not(.btn){display:block;font:700 1.6rem var(--head)}}
+#bar{position:fixed;top:0;left:0;height:4px;width:0;background:var(--lav);z-index:99}
+.hero{padding-top:9rem;min-height:100svh;display:flex;align-items:center;background:radial-gradient(circle at 85% 20%,var(--lav) 0,transparent 22%),var(--bg)}
+.cur{display:inline-block;width:.1em;background:var(--lav);animation:bl 1s steps(1) infinite;height:.9em;vertical-align:-.1em}@keyframes bl{50%{opacity:0}}
+.soc{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:2rem}.soc a{border:2px solid var(--ink);padding:.3rem .9rem;text-decoration:none;font-weight:600;font-size:.9rem}.soc a:hover{background:var(--lav);color:#171717}
+.grid{display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.box{border:2px solid var(--ink);padding:1.4rem;background:var(--bg);box-shadow:5px 5px 0 var(--lav)}
+.box.y{box-shadow:5px 5px 0 var(--lemon)}
+.st b{display:block;font:700 2rem var(--head)}
+.sk{margin-bottom:.9rem;font-size:.9rem}.sk div{display:flex;justify-content:space-between}.tr{height:10px;border:2px solid var(--ink);margin-top:.2rem}.tr i{display:block;height:100%;width:0;background:var(--lav);transition:width 1.2s}
+.tg{display:inline-block;border:2px solid var(--ink);background:var(--lemon);color:#171717;font-size:.78rem;font-weight:600;padding:0 .5rem;margin:0 .3rem .3rem 0}.tg.l{background:var(--soft);color:var(--ink)}
+.ch{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.5rem}.ch button{border:2px solid var(--ink);background:var(--bg);color:var(--ink);font:600 .9rem var(--body);padding:.35rem 1rem;cursor:pointer}.ch button.on{background:var(--lav);color:#171717}
+.pj .tp{display:flex;justify-content:space-between;align-items:center;margin-bottom:.8rem;font-size:.8rem;font-weight:700}
+.rv{opacity:0;transform:translateY(24px);transition:.7s}.rv.in{opacity:1;transform:none}
+.tl{border-left:4px solid var(--lav);padding-left:1.5rem;margin-left:.4rem}.tl>div{margin-bottom:2rem}
+ul.f{padding-left:1.2rem}ul.f li{margin-bottom:.4rem}
+.band{background:var(--ink);color:#FFFFFF}.band .mut{color:#cfcfcf}.band .box{background:#222;border-color:#fff;color:#fff;box-shadow:5px 5px 0 var(--lemon)}.band .tg.l{background:#2d2d2d;color:#fff;border-color:#fff}
+.lem{background:var(--lemon);color:#171717}.lem .mut{color:#333}
+form{display:grid;gap:1rem}label{font-weight:600;font-size:.9rem}
+input,textarea{width:100%;border:2px solid var(--ink);padding:.7rem;font:inherit;background:var(--bg);color:var(--ink)}input:focus,textarea:focus{box-shadow:4px 4px 0 var(--lav);outline:0}
+.er{color:#B00020;font-size:.82rem;min-height:1.1em}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .er{color:#ff8a9b}}
+.md{position:fixed;inset:0;z-index:100;background:rgba(23,23,23,.7);display:flex;align-items:center;justify-content:center;padding:1rem}.md .box{max-width:620px;max-height:88vh;overflow:auto;width:100%;background:var(--bg);box-shadow:8px 8px 0 var(--lemon)}
+footer{background:var(--ink);color:#fff;padding:3rem 0 2rem}footer a{color:var(--lemon)}footer a:hover{color:var(--lav)}footer .col{display:flex;gap:3rem;flex-wrap:wrap}footer ul{list-style:none;padding:0;margin:0}
+#t{position:fixed;bottom:1.5rem;left:50%;transform:translate(-50%,120px);background:var(--lemon);color:#171717;border:2px solid #171717;padding:.6rem 1.2rem;font-weight:700;transition:.4s;z-index:120}#t.s{transform:translate(-50%,0)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}.tr i{width:var(--w)!important}}
+/* MODERN TYPOGRAPHY: Plus Jakarta Sans (headings) + Inter (body) + JetBrains Mono (labels). Change in :root --head/--body/--mono */
+body{font-size:1.0625rem;line-height:1.75;letter-spacing:-.005em;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-weight:800;letter-spacing:-.035em;line-height:1.08}
+h1{font-size:clamp(2.6rem,8.5vw,5.6rem);letter-spacing:-.045em;line-height:1.02}
+h2{font-size:clamp(2rem,5vw,3.4rem)}
+h3{font-size:1.25rem;font-weight:700;letter-spacing:-.02em;line-height:1.25}
+h4{font-size:1rem;font-weight:700;letter-spacing:-.01em}
+.lg{font-weight:800;letter-spacing:-.04em}
+.lk a{font-size:.9rem;font-weight:500}
+.eb{font-family:var(--mono);font-size:.72rem;font-weight:500;text-transform:uppercase;letter-spacing:.12em}
+.btn{font-weight:700;letter-spacing:-.01em}
+.tg,.ch button{font-weight:600}
+.hero p.mut{font-size:1.2rem;line-height:1.7}
+#ty{background:linear-gradient(90deg,#7B3FE4,#A66BFF);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sk{font-weight:500}
+/* LIGHT THEME OVERRIDE */
+html:root,html:root:not([data-theme=light]){color-scheme:light;--bg:#FFFFFF;--ink:#171717;--soft:#F6F1FF;--mut:#555B66;--line:#E7DEF8;--lavd:#6D2FD6}
+html:root:not([data-theme=light]) .hl{color:#171717}
+html:root:not([data-theme=light]) .er,.er{color:#B00020}
+body{background:#fff}
+nav{border-bottom:1px solid var(--line);box-shadow:0 2px 14px rgba(166,107,255,.08)}
+.lg span{background:var(--lemon);border-radius:6px;padding:0 .4rem}
+.eb{border:0;border-radius:99px;background:var(--soft)!important;color:var(--lavd)!important;padding:.3rem .9rem;letter-spacing:.05em}
+.hl{background:linear-gradient(transparent 62%,rgba(255,242,26,.75) 62%)}
+.btn,html:root:not([data-theme=light]) .btn{border:0;border-radius:10px;background:var(--lav);color:#171717;box-shadow:0 6px 16px rgba(166,107,255,.28)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(166,107,255,.38)}.btn:active{transform:none;box-shadow:0 2px 6px rgba(166,107,255,.3)}
+.btn.lv{background:var(--lemon);box-shadow:0 6px 16px rgba(230,215,0,.3)}
+.btn.out{background:#fff;color:#171717;border:1.5px solid var(--line);box-shadow:none}.btn.out:hover{border-color:var(--lav);background:var(--soft)}
+.hero{background:radial-gradient(circle at 90% 10%,rgba(166,107,255,.2) 0,transparent 35%),radial-gradient(circle at 5% 90%,rgba(255,242,26,.22) 0,transparent 30%),#fff}
+.soc a{border:1.5px solid var(--line);border-radius:99px;background:#fff}.soc a:hover{background:var(--soft);border-color:var(--lav)}
+.box,.box.y,.band .box{border:1px solid var(--line);border-radius:16px;background:#fff;color:#171717;box-shadow:0 8px 24px rgba(23,23,23,.06)}
+.box:hover{box-shadow:0 12px 30px rgba(166,107,255,.18)}
+.band{background:var(--soft);color:#171717}.band .mut{color:var(--mut)}
+.lem{background:#FFFCE0;color:#171717}.lem .mut{color:var(--mut)}
+.tr{border:0;border-radius:99px;background:#EFE7FF;height:8px;overflow:hidden}.tr i{border-radius:99px}
+.tg{border:0;border-radius:99px;background:rgba(255,242,26,.55);color:#171717;padding:.05rem .65rem}.tg.l,.band .tg.l{background:var(--soft);color:#4B1FA8;border:0}
+.ch button{border:1.5px solid var(--line);border-radius:99px;background:#fff}.ch button.on{background:var(--lav);border-color:var(--lav);color:#171717}
+.tl{border-left:3px solid var(--line)}.tl>div{position:relative}.tl>div:before{content:"";position:absolute;left:-1.95rem;top:.4rem;width:11px;height:11px;border-radius:50%;background:var(--lav);box-shadow:0 0 0 4px #fff}
+#ag b{color:#171717!important;display:inline-block;background:linear-gradient(transparent 62%,rgba(255,242,26,.75) 62%)}
+input,textarea{border:1.5px solid var(--line);border-radius:10px}input:focus,textarea:focus{border-color:var(--lav);box-shadow:0 0 0 4px rgba(166,107,255,.2)}
+.md{background:rgba(23,23,23,.45)}.md .box{box-shadow:0 20px 50px rgba(23,23,23,.25)}
+footer{background:var(--soft);color:#171717;border-top:1px solid var(--line)}footer a{color:var(--lavd)}footer a:hover{color:#171717}footer p{color:var(--mut)!important}footer h3 span{background:var(--lemon)!important}
+#t{border:0;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+/* RESPONSIVE + VIEWERS */
+html{overflow-x:hidden;-webkit-text-size-adjust:100%}img{max-width:100%;height:auto}
+.w{padding-left:max(1.25rem,env(safe-area-inset-left));padding-right:max(1.25rem,env(safe-area-inset-right))}
+nav .w{max-width:1280px}
+section{padding:clamp(3rem,8vw,5.5rem) 0}
+.lk{gap:clamp(.6rem,1.3vw,1.5rem);overflow:visible}.lk a{font-size:clamp(.78rem,1.05vw,.9rem)}
+.bg{min-width:44px;min-height:44px}
+@media(max-width:1180px){.lk{display:none}.bg{display:block}.lk.o{display:flex;position:fixed;inset:calc(64px + env(safe-area-inset-top,0px)) 0 0;padding:1.5rem;background:#fff;flex-direction:column;justify-content:center;align-items:center;gap:1rem;overflow-y:auto;z-index:60}.lk.o a{display:block;font:800 1.5rem var(--head)}}
+@media(max-width:900px){.hero{padding-top:7rem;min-height:auto;padding-bottom:3rem}}
+@media(max-width:560px){.hero p .btn,.box .btn,#resume .btn{display:block;width:100%;text-align:center;margin:.5rem 0}.soc a{flex:1 1 auto;text-align:center}.box{padding:1.1rem}.stats,.st{grid-template-columns:1fr 1fr}.footer .col{gap:1.5rem}}
+@media(max-width:360px){h1{font-size:2.3rem}.lg{font-size:1.2rem}}
+#contact a,#contact p{overflow-wrap:anywhere}
+.cc{display:flex;flex-direction:column;align-items:flex-start}.cc .btn{margin-top:auto}
+.th{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;margin-bottom:1rem}
+.th img{width:100%;aspect-ratio:4/3;object-fit:contain;background:var(--soft);border:1px solid var(--line);border-radius:10px;display:block}
+.cv{position:fixed;inset:0;z-index:150;background:rgba(23,23,23,.88);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:max(1rem,env(safe-area-inset-top)) 1rem max(1rem,env(safe-area-inset-bottom));gap:.8rem}
+.cv img,.cv iframe{width:auto;max-width:100%;max-height:calc(100dvh - 11rem);object-fit:contain;background:#fff;border-radius:8px}
+.cv iframe{width:min(100%,920px);height:calc(100dvh - 10rem);border:0}
+.cv .cb{color:#fff;text-align:center;line-height:1.4}.cv .cb span{display:block;font-size:.85rem;opacity:.8}
+.cv .cb2{display:flex;gap:.6rem;flex-wrap:wrap;justify-content:center}.cv .cb2 .btn{padding:.5rem 1rem;font-size:.9rem}
+.cv .out{background:#fff}
+/* FIXES */
+.hero>.w{width:100%}
+html:root:not([data-theme=light]) .btn.lv{background:var(--lemon);box-shadow:0 6px 16px rgba(230,215,0,.3)}
+html:root:not([data-theme=light]) .btn.out{background:#fff;color:#171717;border:1.5px solid var(--line);box-shadow:none}
+html:root:not([data-theme=light]) .btn.out:hover{border-color:var(--lav);background:var(--soft)}
+.bg{border:1.5px solid var(--line);border-radius:10px;background:#fff;color:#171717}
+/* ROUND 3: logo, smaller type, alignment, cursor glow */
+.w,nav .w{max-width:1200px}
+.lg{display:flex;align-items:center;gap:.55rem;font-size:1.25rem}.lg img{display:block;border-radius:9px}
+.lg span,footer h3 span{background:none!important;padding:0!important;border-radius:0;color:inherit}
+body{font-size:1rem;line-height:1.7}
+h1{font-size:clamp(2rem,5.2vw,3.5rem);letter-spacing:-.035em;line-height:1.08}
+h2{font-size:clamp(1.5rem,3.2vw,2.15rem)}
+h3{font-size:1.05rem}h4{font-size:.95rem}
+.hero h2{font-size:clamp(1.2rem,2.8vw,1.8rem)}
+.hero p.mut{font-size:1rem;line-height:1.7}
+.st b{font-size:1.3rem}
+#ag b{font-size:2rem!important}
+.btn{font-size:.92rem;padding:.65rem 1.2rem}
+.hero{min-height:auto;padding-top:9rem;padding-bottom:4rem}
+/* ROUND 4: small cursor shadow */
+[hidden]{display:none!important}
+/* GLASS THEME + DOCK MENU */
+:root{--glass:rgba(255,255,255,.6);--glass-b:rgba(255,255,255,.78);--gs:0 8px 32px rgba(90,60,170,.12)}
+html{background:#F7F4FF}
+body{background:transparent!important}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(620px 480px at 88% 6%,rgba(166,107,255,.42),transparent 70%),radial-gradient(540px 440px at 3% 32%,rgba(255,242,26,.34),transparent 70%),radial-gradient(660px 540px at 72% 94%,rgba(166,107,255,.26),transparent 70%),radial-gradient(440px 380px at 18% 98%,rgba(255,242,26,.24),transparent 70%),#F7F4FF}
+section,.band,.lem,.hero{background:transparent!important}
+.box,.box.y,.band .box,.md .box{background:var(--glass)!important;-webkit-backdrop-filter:blur(16px) saturate(150%);backdrop-filter:blur(16px) saturate(150%);border:1px solid var(--glass-b);border-radius:20px;box-shadow:var(--gs),inset 0 1px 0 rgba(255,255,255,.9)}
+.box:hover{box-shadow:0 16px 42px rgba(166,107,255,.22),inset 0 1px 0 rgba(255,255,255,.9)}
+.tg.l,.band .tg.l{background:rgba(166,107,255,.14);color:#4B1FA8}
+.ch button,.soc a,.btn.out,html:root:not([data-theme=light]) .btn.out{background:rgba(255,255,255,.62);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid var(--glass-b)}
+.ch button.on{background:var(--lav);border-color:var(--lav)}
+input,textarea{background:rgba(255,255,255,.7);border:1px solid var(--glass-b);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.th img{background:rgba(255,255,255,.55)}
+.tr{background:rgba(166,107,255,.16)}
+footer{background:rgba(255,255,255,.55);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border-top:1px solid var(--glass-b);color:#171717}
+.brand{position:fixed;top:14px;left:max(16px,env(safe-area-inset-left));z-index:60;padding:.5rem 1.1rem;border-radius:99px;background:var(--glass);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid var(--glass-b);box-shadow:var(--gs);font:800 1.05rem var(--head);letter-spacing:-.03em;color:#171717;text-decoration:none}
+.dock{position:fixed;left:max(14px,env(safe-area-inset-left));top:50%;transform:translateY(-50%);z-index:70;display:flex;flex-direction:column;gap:8px;padding:10px;border-radius:99px;background:rgba(23,23,23,.82);-webkit-backdrop-filter:blur(16px) saturate(150%);backdrop-filter:blur(16px) saturate(150%);border:1px solid rgba(255,255,255,.12);box-shadow:0 14px 36px rgba(23,23,23,.28)}
+.dock a{position:relative;display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;color:rgba(255,255,255,.8);text-decoration:none;transition:background .2s,color .2s,transform .2s}
+.dock a:hover{background:rgba(255,255,255,.16);color:#fff;transform:scale(1.07)}
+.dock a.on{background:var(--lav);color:#171717;box-shadow:0 4px 14px rgba(166,107,255,.55)}
+.dock svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.tip{position:absolute;left:calc(100% + 14px);top:50%;transform:translateY(-50%);background:#171717;color:#fff;padding:.3rem .75rem;border-radius:8px;font-size:.8rem;font-weight:600;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s}
+.dock a:hover .tip,.dock a:focus-visible .tip{opacity:1}
+.dk-t{display:none}
+@media(min-width:901px){body{padding-left:84px}.brand{left:84px}}
+@media(max-height:640px){.dock{max-height:calc(100dvh - 2rem);overflow-y:auto}.tip{display:none}}
+@media(max-width:900px){
+.dk-t{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;position:fixed;top:10px;right:max(14px,env(safe-area-inset-right));z-index:80;width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.2);background:rgba(23,23,23,.85);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);cursor:pointer;box-shadow:0 8px 22px rgba(23,23,23,.25);padding:0}
+.dk-t i{display:block;width:18px;height:2px;background:#fff;border-radius:2px;transition:transform .3s,opacity .2s}
+.dk-t.x i:nth-child(1){transform:translateY(6px) rotate(45deg)}.dk-t.x i:nth-child(2){opacity:0}.dk-t.x i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.dock{left:auto;right:max(14px,env(safe-area-inset-right));top:70px;transform:translateY(-8px) scale(.96);transform-origin:top right;border-radius:28px;max-height:calc(100dvh - 90px);overflow-y:auto;opacity:0;visibility:hidden;transition:opacity .25s,transform .25s,visibility .25s}
+.dock.o{opacity:1;visibility:visible;transform:none}
+.dock a{width:auto;min-width:44px;justify-content:flex-start;gap:.75rem;padding:0 1.2rem 0 .75rem;border-radius:99px}
+.tip{position:static;opacity:1;transform:none;background:none;padding:0;font-size:.95rem;color:inherit}
+}
+</style></head><body>
+<div id="bar"></div><div id="t" role="status"></div>
+<a class="brand" href="#home" aria-label="Gopesh — Home">Gopesh</a>
+<button class="dk-t" id="bg" aria-label="Open menu" aria-expanded="false" aria-controls="dk"><i></i><i></i><i></i></button>
+<div class="dock" id="dk" role="navigation" aria-label="Main"><a href="#home" aria-label="Home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg><span class="tip">Home</span></a><a href="#about" aria-label="About"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span class="tip">About</span></a><a href="#skills" aria-label="Skills"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg><span class="tip">Skills</span></a><a href="#projects" aria-label="Projects"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg><span class="tip">Projects</span></a><a href="#education" aria-label="Education"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5L2 9z"/><path d="M6 11.5V16c3 2.5 9 2.5 12 0v-4.5"/></svg><span class="tip">Education</span></a><a href="#experience" aria-label="Experience"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 012-2h2a2 2 0 012 2v2M3 13h18"/></svg><span class="tip">Experience</span></a><a href="#certs" aria-label="Certifications"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14.5L7 21l5-3 5 3-1.5-6.5"/></svg><span class="tip">Certifications</span></a><a href="#achievements" aria-label="Achievements"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8v5a4 4 0 01-8 0V4zM8 6H4v1a4 4 0 004 4M16 6h4v1a4 4 0 01-4 4M12 13v4M8 21h8M10 17h4"/></svg><span class="tip">Achievements</span></a><a href="#profiles" aria-label="Profiles"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span class="tip">Profiles</span></a><a href="#contact" aria-label="Contact"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span class="tip">Contact</span></a></div>
+<main>
+<section class="hero" id="home"><div class="w"><h1 style="margin-top:.5rem">Hello, World!<br>I'm <span class="hl">GOPESH S</span></h1>
+<h2>I am a <span id="ty"></span><span class="cur"></span></h2>
+<p class="mut" style="max-width:640px">A B.Tech Information Technology student (Expected May 2027) who turns data into clear insights and builds dependable software. I work with <b>SQL</b>, <b>Python</b>, <b>Pandas</b>, <b>Power BI &amp; Tableau</b>, <b>Java</b> and <b>web technologies</b>.</p>
+<p style="margin-top:2rem"><a class="btn" href="#projects">View Projects</a> <a class="btn lv" href="#resume">Resume</a> <a class="btn out" href="#contact">Contact Me</a></p>
+<div class="soc"><a href="https://github.com/Gopesh-S" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/gopesh-s/" rel="noopener">LinkedIn</a><a href="https://leetcode.com/u/GOPESHMUHIL/" rel="noopener">LeetCode</a><a href="mailto:gopeshmuhil@gmail.com">Email</a></div></div></section>
+
+<section id="about" class="lem"><div class="w"><span class="eb" style="background:#171717;color:#FFF21A">Get to know me</span><h2>About Gopesh S</h2>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:2.5rem">
+<div class="rv"><h3>Career Objective & Summary</h3><p>I am a results-driven Information Technology undergraduate at Nandha Engineering College with practical engineering skills. My focus spans data analysis, software development and web applications.</p><p>Having solved over <b>150+ algorithm and data structure problems</b> on platforms like LeetCode, I prioritise clean, modular and optimised code.</p>
+<div class="grid st"><div class="box y"><b>150+</b>LeetCode DSA problems</div><div class="box y"><b>Data & Software</b>Analytics, web apps & ML</div><div class="box y"><b>B.Tech IT '27</b>Nandha Engineering College</div><div class="box y"><b>2</b>Internships: Web Dev & UI/UX</div></div></div>
+<div class="box rv" style="align-self:start;background:#fff;color:#171717"><h3>Quick Information</h3><ul class="f" style="list-style:none;padding:0">
+<li><b>Education:</b> B.Tech IT (2023 – 2027)</li><li><b>Location:</b> Tirupur, Tamilnadu, India</li><li><b>Email:</b> <a href="mailto:gopeshmuhil@gmail.com">gopeshmuhil@gmail.com</a></li><li><b>Phone:</b> <a href="tel:+919976768999">+91 9976768999</a></li><li><b>Languages:</b> English, Tamil</li><li><b>Interests:</b> Software Architecture, Open Source</li></ul><a class="btn lv" href="#resume">Official Resume</a></div></div></div></section>
+
+<section id="skills"><div class="w"><span class="eb">Technical proficiency</span><h2>My Technical <span class="hl">Skills</span></h2>
+<div class="grid" id="sg"></div>
+<h3 style="margin-top:2.5rem">Tools & Core CS Concepts</h3><p id="tools"></p></div></section>
+
+<section id="projects" class="band"><div class="w"><span class="eb">Portfolio highlights</span><h2>Featured Projects</h2>
+<div class="ch" id="ch" role="group" aria-label="Filter projects"></div><div class="grid" id="pg" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))"></div></div></section>
+
+<section id="education"><div class="w"><span class="eb">Academic journey</span><h2>Education & <span class="hl">Qualifications</span></h2><div class="tl">
+<div class="rv"><small class="mut">2023 – Expected May 2027</small><h3>Bachelor of Technology in Information Technology</h3><h4>Nandha Engineering College, Erode</h4><p><b>CGPA: 7.5 / 10.0</b></p><p class="mut">Core Computer Science, Software Development, DBMS, Data Structures & Algorithms, Computer Networks and Machine Learning.</p></div>
+<div class="rv"><small class="mut">Completed</small><h3>Diploma in Computer Science Engineering</h3><h4>Nandha Polytechnic College</h4><p><b>Percentage: 82%</b></p><p class="mut">Programming logic, hardware concepts, web fundamentals, C, C++, database basics and software design principles.</p></div></div></div></section>
+
+<section id="experience" class="lem"><div class="w"><span class="eb" style="background:#171717;color:#FFF21A">Industry exposure</span><h2>Internship Experience</h2><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))">
+<div class="box rv"><small>21 Jun 2025 – 05 Jul 2025</small><h3>Web Development Intern</h3><h4>CYFOTOK INFOSEC LLP</h4><p class="mut">Coimbatore, Tamilnadu, India</p><ul class="f"><li>Worked with team members on assigned web development tasks.</li><li>Understood technical requirements and completed tasks within deadlines.</li><li>Improved teamwork, technical understanding and problem-solving skills.</li></ul><p><span class="tg l">HTML5</span><span class="tg l">CSS3</span><span class="tg l">JavaScript</span><span class="tg l">Web Development</span></p><button class="btn lv" data-c="0">View Certificate</button></div>
+<div class="box rv"><small>23 Dec 2025 – 09 Jan 2026</small><h3>Machine Learning Intern</h3><h4>Erospark Technologies &amp; Solutions</h4><p class="mut">Erode, Tamilnadu, India</p><ul class="f"><li>Gained practical knowledge of machine learning concepts and Python programming.</li><li>Worked with data preprocessing, data analysis and machine learning fundamentals.</li><li>Developed analytical thinking, technical understanding and problem-solving skills.</li></ul><p><span class="tg l">Python</span><span class="tg l">Machine Learning</span><span class="tg l">Data Preprocessing</span><span class="tg l">Data Analysis</span></p><button class="btn lv" data-c="1">View Certificate</button></div></div></div></section>
+
+<section id="certs"><div class="w"><span class="eb">Verified accomplishments</span><h2>Certifications & <span class="hl">Badges</span></h2><div class="grid" id="cg"></div>
+
+</div></section>
+
+<section id="achievements" class="band"><div class="w"><span class="eb">Metrics & milestones</span><h2>Key Achievements</h2><div class="grid" id="ag"></div>
+<h3 style="margin-top:2.5rem">Technical Distinction Highlights</h3><ul class="f"><li><b>Data Structures & Optimization:</b> 150+ DSA problems with strong command of time/space trade-offs.</li><li><b>Predictive Analytics:</b> Feature engineering, missing value imputation and model evaluation for fraud analytics.</li><li><b>Full-Stack Integration:</b> Designed relational MySQL schemas and connected them to web interfaces.</li></ul></div></section>
+
+<section id="profiles"><div class="w"><span class="eb">Coding presence</span><h2>Coding & <span class="hl">Profiles</span></h2><div class="grid">
+<div class="box rv"><h3>GitHub</h3><p class="mut">Open-source repositories, project commits, service-management code and ML notebooks.</p><a class="btn" href="https://github.com/Gopesh-S" rel="noopener">Visit GitHub Profile</a></div>
+<div class="box rv"><h3>LinkedIn</h3><p class="mut">Academic milestones, internship recommendations and career updates.</p><a class="btn lv" href="https://www.linkedin.com/in/gopesh-s/" rel="noopener">Connect on LinkedIn</a></div>
+<div class="box rv"><h3>LeetCode</h3><p class="mut">Arrays, dynamic programming and data structure challenges.</p><a class="btn" href="https://leetcode.com/u/GOPESHMUHIL/" rel="noopener">View LeetCode Profile</a></div></div></div></section>
+
+<section id="resume" class="lem"><div class="w"><span class="eb" style="background:#171717;color:#FFF21A">Recruiter resource</span><h2>Official Resume</h2><div class="box"><h3>Gopesh_S_.pdf</h3><p class="mut">Education, skills, projects and internship experience.</p>
+<p><b>Degree:</b> B.Tech IT (Expected 2027) · <b>Institution:</b> Nandha Engineering College · <b>Key stack:</b> Java, Python, SQL, REST APIs · <b>DSA:</b> 150+ problems</p>
+<p><button class="btn" id="rp">View Resume</button> <a class="btn lv" href="assets/Gopesh_S_.pdf" download>Download Resume</a></p></div></div></section>
+
+<section id="contact"><div class="w"><span class="eb">Let's connect</span><h2>Get In <span class="hl">Touch</span></h2><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:2.5rem">
+<div><h4>Location</h4><p class="mut">Tirupur, Tamilnadu, India</p><h4>Email</h4><p><a href="mailto:gopeshmuhil@gmail.com">gopeshmuhil@gmail.com</a> <button class="tg" id="cp" style="cursor:pointer">Copy</button></p><h4>Phone</h4><p><a href="tel:+919976768999">+91 9976768999</a></p><h4>Status</h4><p class="mut">Open for Data Analyst &amp; Software Developer roles and internships</p></div>
+<div class="box"><h3>Send Me a Message</h3><p class="mut">Have a role, opportunity or project inquiry? Reach out directly.</p>
+<form id="fm" novalidate><div><label for="n">Full Name *</label><input id="n"><div class="er"></div></div><div><label for="e">Email Address *</label><input id="e" type="email"><div class="er"></div></div><div><label for="s">Subject *</label><input id="s"><div class="er"></div></div><div><label for="m">Message *</label><textarea id="m" rows="4"></textarea><div class="er"></div></div><button class="btn" id="sb">Send Message</button></form><div id="ok" hidden role="status" aria-live="polite"></div></div></div></div></section>
+</main>
+<footer><div class="w"><div class="col"><div style="max-width:300px"><h3 class="lg" style="display:flex;align-items:center;gap:.5rem"><span>Gopesh</span></h3><p style="color:#cfcfcf">Turning data into insight and building dependable software.</p></div>
+<div><h4>Quick Links</h4><ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#experience">Experience</a></li><li><a href="#certs">Certifications</a></li><li><a href="#contact">Contact</a></li></ul></div>
+<div><h4>Connect</h4><ul><li><a href="https://github.com/Gopesh-S">GitHub</a></li><li><a href="https://www.linkedin.com/in/gopesh-s/">LinkedIn</a></li><li><a href="https://leetcode.com/u/GOPESHMUHIL/">LeetCode</a></li><li><a href="mailto:gopeshmuhil@gmail.com">gopeshmuhil@gmail.com</a></li><li><a href="tel:+919976768999">+91 9976768999</a></li></ul></div></div>
+<p style="margin-top:2rem;color:#cfcfcf;font-size:.85rem">© 2026 Gopesh S. All Rights Reserved.</p></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4.4.1/dist/email.min.js"></script>
+<script>
+/* EmailJS: paste your 3 values from https://dashboard.emailjs.com (Email Services -> Service ID, Email Templates -> Template ID, Account -> Public Key) */
+const EMAILJS={publicKey:"dzG2DSccHMMYSnrJO",serviceId:"service_pzx6ess",templateId:"template_bvpp4c6"};
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+// TODO: edit content below
+const SK=[['Programming Languages',[['Java (Core & OOP)',90],['Python (ML & Scripts)',85],['C++',75],['JavaScript (ES6+)',88],['SQL (MySQL)',85]]],['Web Development & APIs',[['HTML5 & CSS3',92],['RESTful APIs & HTTP',86],['JSON & Web Protocols',90],['Responsive UI / UX',88]]],['Data Analysis & Machine Learning',[['Pandas & NumPy',82],['Scikit-Learn',80],['EDA & Preprocessing',85],['Power BI & Tableau',78]]]];
+const TOOLS='Data Structures & Algorithms,OOP,DBMS & SQL Optimization,Operating Systems,Computer Networks,Git & GitHub,Docker (Basic),Linux,VS Code,Jupyter & Colab,Cloud Concepts (AWS/GCP),Analytical & Communication'.split(',');
+const PJ=[{t:'Car Service Management System',c:'Full-Stack Web',d:'A full-stack vehicle service app to streamline appointments, service status tracking and database operations.',tg:['HTML5','CSS3','JavaScript','SQL','REST APIs'],f:'Appointment booking, customer records, service history tracking.',ch:'Optimizing SQL queries and ensuring a responsive cross-browser UI.',r:'Reduced service booking lead time by 40% and simplified workflow.'},
+{t:'Fraud Detection using Machine Learning',c:'Machine Learning',d:'A financial security system that identifies suspicious transactions using predictive ML and statistical preprocessing.',tg:['Python','SQL','Pandas','NumPy','Scikit-learn'],f:'Automated feature engineering, outlier detection, predictive risk scoring.',ch:'Managing severe class imbalance in transaction data.',r:'High precision and recall on fraud detection benchmarks.'}];
+const CE=[
+{t:'IBM Data Analytics',
+ o:'IBM',
+ m:'Dec 2026',
+ k:'Course Completion',
+ f:'IBM certficate'},
+
+ {t:'Deloitte Data Analytics',
+ o:'Deloitte',
+ m:'Dec 2026',
+ k:'Course Completion',
+ f:'Deloittle certficate'},
+
+ {t:'MangoDB Skill',
+ o:'MangoDB',
+ m:'Jun 2025',
+ k:'Course Completion',
+ f:'MangoDB certificate'},
+
+{t:'Web Development Internship',o:'CYFOTOK INFOSEC LLP',m:'21 Jun – 05 Jul 2025',k:'Internship',f:'internship-cyfotok-web-development',p:1},
+{t:'Machine Learning Internship',o:'Erospark Technologies & Solutions',m:'23 Dec 2025 – 09 Jan 2026',k:'Internship',f:'internship-erospark-machine-learning',p:1},
+{t:'AI for Beginners',o:'HP LIFE · HP Foundation',m:'Presented 12/9/2025',k:'Certificate',f:'hp-life-ai-for-beginners'},
+{t:'Cloud Computing',o:'NPTEL · IIT Kharagpur',m:'Jul–Oct 2024 · Score 64% · Elite',k:'NPTEL',f:'nptel-cloud-computing'},
+{t:'Privacy and Security in Online Social Media',o:'NPTEL · IIIT Hyderabad',m:'Jan–Apr 2025 · Score 61% · Elite',k:'NPTEL',f:'nptel-privacy-security-social-media'},
+{t:'Cyber Security and Privacy',o:'NPTEL · IIT Madras',m:'Jul–Oct 2025 · Score 55%',k:'NPTEL',f:'nptel-cyber-security-privacy'},
+{t:'AI in Human Resource Management',o:'NPTEL · IIT Guwahati',m:'Jan–Apr 2026 · Score 66% · Elite',k:'NPTEL',f:'nptel-ai-in-hrm'}];
+const AC=[[150,'+','Coding Problems Solved','LeetCode DSA'],[2,'+','Engineering Projects','Data & Software Systems'],[2,'','Industry Internships','Web Dev & Machine Learning'],[10,'','Certificates','IBM, Deloitte, MangoDB & Internships, NPTEL, HP LIFE']];
+$('#sg').innerHTML=SK.map(([h,a])=>`<div class="box rv"><h3>${h}</h3>${a.map(([n,v])=>`<div class="sk"><div><span>${n}</span><b>${v}%</b></div><div class="tr"><i data-w="${v}%" style="--w:${v}%"></i></div></div>`).join('')}</div>`).join('');
+$('#tools').innerHTML=TOOLS.map(t=>`<span class="tg l">${t}</span>`).join('');
+const cats=['All Projects',...new Set(PJ.map(p=>p.c)),'Future Innovations'];
+function draw(f){const l=PJ.filter(p=>f==='All Projects'||p.c===f);$('#pg').innerHTML=l.length?l.map(p=>`<article class="box pj rv in"><div class="tp"><span class="tg">Completed</span><span>${p.c}</span></div><h3>${p.t}</h3><p>${p.d}</p><p>${p.tg.map(t=>`<span class="tg l">${t}</span>`).join('')}</p><button class="btn" data-i="${PJ.indexOf(p)}" style="padding:.4rem 1rem;font-size:.9rem">Quick View</button> <a class="btn out" style="padding:.4rem 1rem;font-size:.9rem" href="https://github.com/Gopesh-S" rel="noopener">Code</a></article>`).join(''):'<p>More projects coming soon.</p>';
+ $$('[data-i]').forEach(b=>b.onclick=()=>{const p=PJ[b.dataset.i];modal(`<h3>${p.t}</h3><p>${p.d}</p><p><b>Features:</b> ${p.f}</p><p><b>Challenges:</b> ${p.ch}</p><p><b>Results:</b> ${p.r}</p>`)})}
+$('#ch').innerHTML=cats.map((c,i)=>`<button class="${i?'':'on'}">${c}</button>`).join('');
+$('#ch').onclick=e=>{if(e.target.tagName!=='BUTTON')return;$$('#ch button').forEach(b=>b.classList.toggle('on',b===e.target));draw(e.target.textContent)};draw('All Projects');
+$('#cg').innerHTML=CE.map((c,i)=>`<article class="box cc rv"><button class="th" data-c="${i}" aria-label="View ${c.t} certificate"><img src="assets/certificates/thumbs/${c.f}.jpg" alt="${c.t} certificate" width="560" height="${c.p?767:401}" loading="lazy"></button><span class="tg">${c.k}</span><h3>${c.t}</h3><p class="mut">${c.o}<br>${c.m}</p><button class="btn" data-c="${i}">View Certificate</button></article>`).join('');
+$('#ag').innerHTML=AC.map(a=>`<div class="box rv"><b style="font:700 2.8rem var(--head);color:var(--lemon)"><span data-n="${a[0]}">0</span>${a[1]}</b><h3>${a[2]}</h3><p class="mut">${a[3]}</p></div>`).join('');
+function modal(h){const m=document.createElement('div');m.className='md';m.setAttribute('role','dialog');m.setAttribute('aria-modal','true');m.innerHTML=`<div class="box">${h}<button class="btn lv" style="margin-top:1rem">Close</button></div>`;const c=()=>{m.remove();removeEventListener('keydown',k)},k=e=>e.key==='Escape'&&c();m.onclick=e=>{if(e.target===m||e.target.tagName==='BUTTON')c()};addEventListener('keydown',k);document.body.appendChild(m);$('button',m).focus()}
+let cvi=-1;
+function closeCv(){const v=$('.cv:not(.rvw)');if(v)v.remove();cvi=-1;document.body.style.overflow=''}
+function cert(i){const n=CE.length;i=(i+n)%n;cvi=i;const c=CE[i];let v=$('.cv:not(.rvw)');if(!v){v=document.createElement('div');v.className='cv';v.setAttribute('role','dialog');v.setAttribute('aria-modal','true');v.setAttribute('aria-label','Certificate viewer');document.body.appendChild(v);document.body.style.overflow='hidden';
+ v.onclick=e=>{if(e.target===v||e.target.hasAttribute('data-x'))closeCv();else if(e.target.hasAttribute('data-p'))cert(cvi-1);else if(e.target.hasAttribute('data-n'))cert(cvi+1)}}
+ const u='assets/certificates/'+c.f+'.jpg';v.innerHTML=`<div class="cb"><b>${c.t}</b><span>${c.o} · ${c.m}</span></div><img src="${u}" alt="${c.t} certificate"><div class="cb2"><button class="btn out" data-p aria-label="Previous">← Prev</button><a class="btn" href="${u}" target="_blank" rel="noopener">Open full size</a><button class="btn out" data-n aria-label="Next">Next →</button><button class="btn lv" data-x>Close</button></div>`;$('[data-x]',v).focus()}
+function closeRv(){const v=$('.rvw');if(v)v.remove();document.body.style.overflow=''}
+$('#rp').onclick=()=>{closeRv();const v=document.createElement('div');v.className='cv rvw';v.setAttribute('role','dialog');v.setAttribute('aria-modal','true');v.setAttribute('aria-label','Resume');
+ v.innerHTML='<div class="cb"><b>Gopesh S — Resume</b><span>If the preview does not load on your device, use “Open in new tab”.</span></div><iframe src="assets/Gopesh_S_.pdf#view=FitH" title="Resume of Gopesh S"></iframe><div class="cb2"><a class="btn" href="assets/Gopesh_S_.pdf" target="_blank" rel="noopener">Open in new tab</a><a class="btn lv" href="assets/Gopesh_S_.pdf" download>Download</a><button class="btn out" data-x>Close</button></div>';
+ v.onclick=e=>{if(e.target===v||e.target.hasAttribute('data-x'))closeRv()};document.body.appendChild(v);document.body.style.overflow='hidden';$('[data-x]',v).focus()};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(b)cert(+b.dataset.c)});
+addEventListener('keydown',e=>{if(e.key==='Escape'){closeCv();closeRv()}if(cvi>=0){if(e.key==='ArrowRight')cert(cvi+1);if(e.key==='ArrowLeft')cert(cvi-1)}});
+const words=['Data Analyst','Software Developer'],ty=$('#ty');let wi=0,ci=0,del=0;
+function tick(){const w=words[wi];ci+=del?-1:1;ty.textContent=w.slice(0,ci);let d=del?40:90;if(!del&&ci===w.length){del=1;d=1400}else if(del&&!ci){del=0;wi=(wi+1)%words.length;d=300}setTimeout(tick,d)}
+matchMedia('(prefers-reduced-motion:reduce)').matches?ty.textContent=words[0]:tick();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;t.classList.add('in');io.unobserve(t);$$('.tr i',t).forEach(i=>i.style.width=i.dataset.w);const n=$('[data-n]',t);if(n){const T=+n.dataset.n;let c=0;const id=setInterval(()=>{c+=Math.max(1,Math.round(T/40));if(c>=T){c=T;clearInterval(id)}n.textContent=c},30)}}),{threshold:.15});
+$$('.rv').forEach(e=>io.observe(e));
+const secs=$$('main section'),links=$$('#dk a');
+addEventListener('scroll',()=>{const h=document.documentElement;$('#bar').style.width=scrollY/(h.scrollHeight-innerHeight)*100+'%';let cur='';secs.forEach(s=>{if(s.getBoundingClientRect().top<140)cur=s.id});links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur))},{passive:true});
+const dk=$('#dk'),bgb=$('#bg');function menu(o){dk.classList.toggle('o',o);bgb.classList.toggle('x',o);bgb.setAttribute('aria-expanded',o);bgb.setAttribute('aria-label',o?'Close menu':'Open menu')}
+bgb.onclick=e=>{e.stopPropagation();menu(!dk.classList.contains('o'))};dk.onclick=e=>{if(e.target.closest('a'))menu(false)};document.addEventListener('click',e=>{if(!e.target.closest('#dk,#bg'))menu(false)});addEventListener('resize',()=>{if(innerWidth>900)menu(false)});
+function toast(t){const e=$('#t');e.textContent=t;e.className='s';setTimeout(()=>e.className='',2000)}
+$('#cp').onclick=async()=>{const text='gopeshmuhil@gmail.com';try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(text)}else{const i=document.createElement('textarea');i.value=text;i.style.position='fixed';i.style.opacity='0';document.body.appendChild(i);i.select();const copied=document.execCommand('copy');i.remove();if(!copied)throw new Error('Copy failed')}toast('Email copied')}catch(e){toast('Could not copy email')}};
+$('#fm').onsubmit=async e=>{e.preventDefault();let ok=true;const chk=(id,v,m)=>{$('#'+id).nextElementSibling.textContent=v?'':m;if(!v)ok=false};
+chk('n',$('#n').value.trim(),'Please enter your full name');chk('e',/^\S+@\S+\.\S+$/.test($('#e').value),'Please enter a valid email address');chk('s',$('#s').value.trim(),'Please enter a message subject');chk('m',$('#m').value.trim().length>=10,'Message must be at least 10 characters');
+if(!ok)return;const to='gopeshmuhil@gmail.com',v={from_name:$('#n').value.trim(),from_email:$('#e').value.trim(),subject:$('#s').value.trim(),message:$('#m').value.trim(),to_email:to},o=$('#ok'),b=$('#sb');
+const fallback=(msg,auto)=>{const su=encodeURIComponent(v.subject+' — via portfolio'),bd=encodeURIComponent(v.message+'\n\n— '+v.from_name+' ('+v.from_email+')'),mt='mailto:'+to+'?subject='+su+'&body='+bd,gm='https://mail.google.com/mail/?view=cm&fs=1&to='+to+'&su='+su+'&body='+bd;
+ $('#fm').hidden=true;o.hidden=false;o.innerHTML='<h3>'+msg+'</h3><p class="mut">Your message is ready. Press Send in your email app, or use a button below.</p><a class="btn" href="'+mt+'" target="_blank" rel="noopener">Open Email App</a> <a class="btn lv" href="'+gm+'" target="_blank" rel="noopener">Open in Gmail</a>';
+ if(auto){const a=document.createElement('a');a.href=mt;a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove()}};
+const live=window.emailjs&&!/YOUR_/.test(EMAILJS.publicKey+EMAILJS.serviceId+EMAILJS.templateId);
+if(!live){fallback('One last step: press Send',true);return}
+b.disabled=true;b.textContent='Sending…';
+try{await emailjs.send(EMAILJS.serviceId,EMAILJS.templateId,v,{publicKey:EMAILJS.publicKey});$('#fm').hidden=true;o.hidden=false;o.innerHTML='<h3>Message sent successfully!</h3><p class="mut">Thank you for reaching out. Gopesh will reply to your email soon.</p>';toast('Message sent successfully!')}
+catch(err){b.disabled=false;b.textContent='Send Message';fallback('Sorry, the message could not be sent')}};
+</script></body></html>
